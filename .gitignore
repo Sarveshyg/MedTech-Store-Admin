@@ -1,0 +1,30 @@
+# node
+node_modules/
+
+# env
+.env
+.env.*
+
+# build
+dist/
+build/
+
+# logs
+*.log
+logs/
+
+# coverage
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# cache
+.cache/
+.parcel-cache/
+.eslintcache
